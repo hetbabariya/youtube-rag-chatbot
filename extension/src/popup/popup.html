@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube Chatbot</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <div>
+          <div class="title">YouTube Chatbot</div>
+          <div id="videoId" class="subtitle">Video: —</div>
+        </div>
+        <div class="header-actions">
+          <select id="langSelect" class="select" title="Choose transcript language">
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+          </select>
+          <select id="videoSelect" class="select" title="Choose a video"></select>
+          <button id="clear" class="icon-button" type="button" title="Clear conversation">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <div id="status" class="status"></div>
+
+      <form id="form" class="composer">
+        <input id="question" class="input" placeholder="Ask about this video…" autocomplete="off" />
+        <button id="send" class="btn" type="submit">Send</button>
+      </form>
+    </div>
+
+    <script src="./popup.js"></script>
+  </body>
+</html>
